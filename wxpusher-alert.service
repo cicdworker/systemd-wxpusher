@@ -1,0 +1,17 @@
+[Unit]
+Description=Personal backup alert (preview unless configured)
+StartLimitIntervalSec=1min
+StartLimitBurst=3
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -I -B /usr/local/libexec/systemd-wxpusher/notify.py --preview
+TimeoutStartSec=15s
+DynamicUser=yes
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateNetwork=yes
+ProtectSystem=strict
+ProtectHome=yes
+LimitCORE=0
+UnsetEnvironment=SSLKEYLOGFILE

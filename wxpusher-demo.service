@@ -1,0 +1,9 @@
+[Unit]
+Description=Intentional one-shot failure for the personal alert demo
+OnFailure=wxpusher-alert.service
+
+[Service]
+Type=oneshot
+DynamicUser=yes
+NoNewPrivileges=yes
+ExecStart=/usr/bin/false
