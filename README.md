@@ -4,6 +4,8 @@
 
 由 WxPusher 团队独立维护，含自有产品推广。文档、代码与测试由 AI 辅助制作。此示例与 systemd 项目无隶属关系，非 systemd 官方组件。
 
+[日志有失败短句，手机为什么没收到？](FAILURE-LAB.md) 用九个离线例子对比预览、漏配和重复发送。练习文件在当前分支，v0.1.0 压缩包内没有这份练习。
+
 ## 1. 先看效果，完全离线
 
 下载 [v0.1.0 源码包](https://github.com/cicdworker/systemd-wxpusher/releases/tag/v0.1.0)，解压并审阅文件，在解压目录执行。仅需 Python 3.9 及以上和标准库。
